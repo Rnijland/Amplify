@@ -127,9 +127,9 @@ const Footer = memo(function Footer() {
             <address className="not-italic">
               <ul className="space-y-2">
                 <li>
-                  <a href="mailto:hello@amplify.com" className="inline-flex items-center gap-2 hover:text-pink transition-colors">
+                  <a href="mailto:hello@amplifybyaura.nl" className="inline-flex items-center gap-2 hover:text-pink transition-colors">
                     <Mail className="h-4 w-4" aria-hidden="true" />
-                    <span>hello@amplify.com</span>
+                    <span>hello@amplifybyaura.nl</span>
                   </a>
                 </li>
                 <li>
@@ -160,11 +160,11 @@ const Footer = memo(function Footer() {
             <address className="not-italic">
               <div className="grid grid-cols-2 items-center justify-items-center gap-3 text-sm leading-none max-w-[380px] mx-auto sm:text-base">
                 <a
-                  href="mailto:hello@amplify.com"
+                  href="mailto:hello@amplifybyaura.nl"
                   className="inline-flex items-center gap-1.5 hover:text-pink transition-colors whitespace-nowrap"
                 >
                   <Mail className="h-5 w-5 sm:h-6 sm:w-6" aria-hidden="true" />
-                  <span>hello@amplify.com</span>
+                  <span>hello@amplifybyaura.nl</span>
                 </a>
                 <a
                   href="tel:+31629239092"
